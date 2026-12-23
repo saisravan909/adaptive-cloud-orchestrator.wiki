@@ -1,6 +1,6 @@
 # Demo Runbook: Live Conference Walkthrough
 
-**Quick Links:** [Wiki Home](Home) | [GitHub Actions (Benchmark Runs)](https://github.com/saisravan909/adaptive-cloud-orchestrator/actions) | [Interactive Showcase (Pending `pages.yml` green)](https://saisravan909.github.io/adaptive-cloud-orchestrator/)
+**Quick Links:** [Wiki Home](Home) | [GitHub Actions (Benchmark Runs)](https://github.com/saisravan909/adaptive-cloud-orchestrator/actions) | [Interactive Showcase ](https://saisravan909.github.io/adaptive-cloud-orchestrator/)
 
 > **Goal:** Deliver a crisp, high-credibility live walkthrough of **Adaptive Cloud Orchestrator** using verified **Run #15** results, an intuitive helpdesk analogy, and transparent CI disclosures.
 
