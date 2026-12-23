@@ -9,7 +9,7 @@
 
 ## Visual Walkthrough
 
-![Run #15 Executive Infographic](https://raw.githubusercontent.com/saisravan909/adaptive-cloud-orchestrator/main/docs/example infographic.png)
+![Run #15 Executive Infographic](https://raw.githubusercontent.com/saisravan909/adaptive-cloud-orchestrator/main/docs/exampleinfographic.png)
 
 *(Upload `run15-infographic.png` to `docs/` in your main repo, or change the path to `assets/run15-infographic.png` if pushing directly to the Wiki repo.)*
 
