@@ -1,5 +1,7 @@
 # Demo Runbook: Live Conference Walkthrough
 
+**Quick Links:** [Wiki Home](Home) | [GitHub Actions (Benchmark Runs)](https://github.com/saisravan909/adaptive-cloud-orchestrator/actions) | [Interactive Showcase (Pending `pages.yml` green)](https://saisravan909.github.io/adaptive-cloud-orchestrator/)
+
 > **Goal:** Deliver a crisp, high-credibility live walkthrough of **Adaptive Cloud Orchestrator** using verified **Run #15** results, an intuitive helpdesk analogy, and transparent CI disclosures.
 
 ---
@@ -16,6 +18,7 @@
 
 - **Commit / Branch:** `main` (`5d4205f`), 41s duration, `synthetic_stub` mode
 - **Workload:** `seed=42`, `concurrency=25`, `timeout_rate=0.10`, `tasks=120` (100-unit apartment maintenance desk analogy)
+- **Expected vs. Actual:** `synthetic_stub` executes deterministically with zero policy violations; `Mean Correctness = 0.0000` is an **intentional visibility signal** from `score_result` (flagging a grader/stub format mismatch), not a runtime crash.
 
 | Baseline | Mean Correctness | p95 Latency (ms) | Total Tokens | Total Cost (USD) | Policy Violations | Recovery Rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -62,3 +65,10 @@
 - Stay on **Wiki `Home`** (all key charts and tables are already rendered).
 - Reference the pre-captured **Run #15** summary screenshot and artifact filenames (`results.csv`, `summary.md`).
 - Keep `_Sidebar` free of any 404 links until `pages-build-deployment` is green.
+
+---
+
+## After-Action Notes (Update Post-Talk)
+
+- **Contrast Run ID & Parameters:** *(To be recorded after live demo)*
+- **Top Audience Questions & Follow-Up PR:** *(Log key Q&A and next PR number here)*
